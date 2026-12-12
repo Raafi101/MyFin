@@ -1,0 +1,33 @@
+{
+  "name": "myfin-source",
+  "version": "0.1.0",
+  "description": "Local desktop finances, net worth, and cash-flow planner.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "smoke": "node scripts/smoke.js",
+    "smoke:electron": "electron . --smoke",
+    "check:plaid": "electron scripts/check-plaid-electron.js",
+    "dist": "electron-builder --win portable",
+    "build:latest": "node scripts/build-latest.js"
+  },
+  "build": {
+    "appId": "app.myfin.source",
+    "productName": "MyFin",
+    "files": [
+      "main.js",
+      "profile.js",
+      "preload.js",
+      "renderer/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": "portable",
+      "signAndEditExecutable": false
+    }
+  },
+  "devDependencies": {
+    "electron": "^31.7.7",
+    "electron-builder": "^24.13.3"
+  }
+}

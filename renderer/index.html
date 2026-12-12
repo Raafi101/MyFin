@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' https://cdn.plaid.com; connect-src 'self' https://cdn.plaid.com https://*.plaid.com; frame-src https://*.plaid.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.plaid.com;"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MyFin</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="./app.js"></script>
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">M</div>
+          <div class="brand-copy">
+            <div class="brand-name">MyFin</div>
+            <div class="brand-subtitle">My finances planner</div>
+          </div>
+          <button id="sidebar-toggle" class="icon-button sidebar-toggle" type="button" title="Collapse sidebar" aria-label="Collapse sidebar">‹</button>
+        </div>
+        <nav id="nav" class="nav"></nav>
+        <div class="sidebar-footer">
+          <button id="sync-button" class="secondary-button full-width icon-text-button" type="button" title="Refresh All">
+            <span class="button-icon">↻</span>
+            <span class="button-label">Refresh All</span>
+          </button>
+          <div id="data-path" class="data-path"></div>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <h1 id="view-title">Dashboard</h1>
+            <p id="view-subtitle">A local desktop command center for cash flow, holdings, and net worth.</p>
+          </div>
+          <div class="topbar-actions">
+            <span id="save-state" class="save-state">Saved</span>
+          </div>
+        </header>
+
+        <section id="status" class="status" hidden></section>
+        <section id="content" class="content"></section>
+      </main>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,30 @@
+node_modules/
+dist/
+release/
+.latest-build/
+*.exe
+*.asar
+*.lnk
+*.log
+
+# Local profiles, backups, exports, and credentials are not source files.
+myfin-data.json*
+portfolio-data.json*
+.env
+.env.*
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.csv
+*.xlsx
+*.sqlite*
+*.db
+*.bak
+.ipynb_checkpoints/
+__pycache__/
+
+# Commit only the deliberately synthetic notebook.
+*.ipynb
+!examples/cash-flow.ipynb
